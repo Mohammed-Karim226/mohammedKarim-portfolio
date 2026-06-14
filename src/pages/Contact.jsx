@@ -33,7 +33,7 @@ const Contact = () => {
       '90ke9l6oztSHAn6qw'
     ).then(()=>{
       setIsLoading(false);
-      showAlert({show:true, text:'messesge send successfull', type:'success'});
+      showAlert({show:true, text:'Message sent successfully!', type:'success'});
       setTimeout(()=>{
         hideAlert();
         setCurrentAnimation('idle');
@@ -44,7 +44,7 @@ const Contact = () => {
       setIsLoading(false);
       setCurrentAnimation('idle')
       console.log(err);
-      showAlert({show:false, text:"messesge doesn't send successfull", type:'danger'});
+      showAlert({show:false, text:"Message failed to send. Please try again.", type:'danger'});
     })
   };
 
@@ -73,7 +73,7 @@ const Contact = () => {
                 Message
                 <textarea  name='message' rows={4} className='textarea' placeholder='Let me know how can i help you !' required value={form.message} onChange={handleChange} onFocus={handleFocus} onBlur={handleBlur} />
               </label>
-              <button className='btn' disabled={isLoading} type='submit' onFocus={handleFocus} onBlur={handleBlur}>{isLoading ? 'Sending...' : 'Send Messege'}</button>
+              <button className='btn' disabled={isLoading} type='submit' onFocus={handleFocus} onBlur={handleBlur}>{isLoading ? 'Sending...' : 'Send Message'}</button>
           </form>
      </div>
      <div className='lg:w-1/2 w-full lg-:h-auto md:h[550px] h-[350px]' >

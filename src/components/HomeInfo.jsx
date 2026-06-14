@@ -16,16 +16,16 @@ const renderContent = {
         <h1
         className='sm:text-xl sm:leading-snug text-center neo-brutalism-blue py-4 px-8 text-white mx-5'
         >
-          Hi, I am  <span className='font-semibold'> Mohammed Karim</span>👋
+          Hi, I am <span className='font-semibold'>Mohammed Karim</span> 👋
           <br/>
-          Software Engineer | React Developer
+          Frontend Specialist | React & Next.js Developer
         </h1>
     ),
     2:(
-        <InfoBox text='Worked on many projects and picked up many skills along the way' link='/about' btnText='learn more...' />
+        <InfoBox text='Full-stack developer crafting apps with React, Next.js, and TypeScript' link='/about' btnText='Learn more' />
     ),
     3:(
-        <InfoBox text='I have led multiple projects to success throughout my journey, Curious about the impact they have made?' link='/projects' btnText='Visit my portfolio' />
+        <InfoBox text='8+ open-source projects — fintech, LMS, CRM, fitness, and more. Take a look!' link='/projects' btnText='View projects' />
     ),
     4:(
         <InfoBox text="Need a project done or looking for a dev? I'm just a few keystrokes away" link='/contact' btnText="Let's talk" />

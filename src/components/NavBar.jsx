@@ -7,8 +7,9 @@ const NavBar = () => {
             <p className='blue-gradient_text '>MK_7</p>
         </NavLink>
         <nav className='flex text-lg gap-7 font-medium'>
-            <NavLink to='/about' className={({isActive})=> isActive ? 'text-blue-500' : 'text-black'} >About</NavLink>
-            <NavLink to='/projects' className={({isActive})=> isActive ? 'text-blue-500' : 'text-black'} >Projects</NavLink>
+            <NavLink to='/about' className={({isActive})=> isActive ? "nav-link-active  rounded-full backdrop-blur-xl border border-transparent px-4 trasnsition-all duration-300" : ""} >About</NavLink>
+            <NavLink to='/projects' className={({isActive})=> isActive ? "nav-link-active  rounded-full backdrop-blur-xl border border-transparent px-4 trasnsition-all duration-300" : ""} >Projects</NavLink>
+            <NavLink to='/contact' className={({isActive})=> isActive ? "nav-link-active  rounded-full backdrop-blur-xl border border-transparent px-4 trasnsition-all duration-300"  : ""} >Contact</NavLink>
         </nav>
     </header>
   )
