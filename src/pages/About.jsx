@@ -10,8 +10,21 @@ const About = () => {
       </h1>
       <div className='mt-5 flex flex-col gap-3 text-slate-500'>
         <p>
-        Software Engineer based in Egypt, specializing in technical
-          education through hands-on learning and building applications.
+          Experienced Web Developer and Frontend Specialist based in Egypt.
+          I build dynamic, responsive applications with React, Next.js, and TypeScript —
+          from real-time fintech dashboards and learning platforms to CRM and fitness tools.
+        </p>
+        <p>
+          I'm passionate about clean architecture, polished UX, and shipping products
+          that solve real problems. Check out my open-source work on{' '}
+          <a
+            href='https://github.com/Mohammed-Karim226'
+            target='_blank'
+            rel='noopener noreferrer'
+            className='text-blue-600 font-medium hover:underline'
+          >
+            GitHub
+          </a>.
         </p>
       </div>
       <div className='py-10 flex flex-col' >
@@ -38,10 +51,13 @@ const About = () => {
         <h3 className='subhead-text' >Work Experience</h3>
         <div className='mt-5 flex flex-col gap-3 text-slate-500'>
           <p>
-          As a dedicated student nearing graduation, I have actively engaged with diverse academic projects, continuously refining my skills and knowledge. My experiences have encompassed a variety of coursework and collaborative projects, providing a solid foundation for my academic growth
+            From freelance client work to academic projects at FCAI USC, I've grown from
+            building JavaScript interfaces to architecting full-stack Next.js applications.
+            Each role sharpened my skills in React, TypeScript, and modern web development.
           </p>
         </div>
         <div className='mt-12 flex'>
+          {/* time lime */}
             <VerticalTimeline>
               {
                 experiences.map((experience) =>(
